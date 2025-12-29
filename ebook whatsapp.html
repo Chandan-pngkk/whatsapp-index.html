@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="as">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lucent GK - Assamese Ebook</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg,#f5f7fa 0%,#c3cfe2 100%);
+      color:#333; line-height:1.6; min-height:100vh; display:flex; flex-direction:column;
+    }
+    header { background:linear-gradient(to right,#0061ff,#60efff); color:white; padding:25px 20px; text-align:center; box-shadow:0 4px 12px rgba(0,0,0,0.1); }
+    .logo{font-size:2.5rem;margin-bottom:10px;}
+    h1{font-size:1.8rem;margin-bottom:5px;}
+    .subtitle{font-size:1rem;opacity:0.9;}
+    .container{max-width:800px;margin:40px auto;padding:30px;background:white;border-radius:15px;box-shadow:0 10px 30px rgba(0,0,0,0.1);flex:1;}
+    .book-cover{text-align:center;margin:20px 0;}
+    .book-cover img{max-width:200px;border-radius:10px;box-shadow:0 8px 16px rgba(0,0,0,0.15);}
+    .features{display:flex;flex-wrap:wrap;gap:15px;margin:25px 0;}
+    .feature{flex:1 1 200px;background:#f8f9fa;padding:15px;border-radius:10px;text-align:center;}
+    .feature i{font-size:2rem;color:#0061ff;margin-bottom:10px;}
+    .price{font-size:1.4rem;color:#2e7d32;background:#e8f5e9;padding:15px;border-radius:10px;margin:20px 0;text-align:center;font-weight:bold;border:2px dashed #2e7d32;}
+    .form-group{margin-bottom:20px;}
+    label{display:block;margin-bottom:8px;font-weight:600;}
+    input[type="tel"]{width:100%;padding:15px;border:2px solid #ddd;border-radius:8px;font-size:16px;transition:border-color 0.3s;}
+    input[type="tel"]:focus{border-color:#0061ff;outline:none;}
+    .progress-container{background:#ecf0f1;border-radius:10px;height:25px;margin:20px 0;overflow:hidden;box-shadow:inset 0 2px 5px rgba(0,0,0,0.1);}
+    .progress-bar{height:100%;background:linear-gradient(to right,#2ecc71,#1abc9c);width:0%;border-radius:10px;transition:width 0.8s ease;position:relative;}
+    .progress-text{position:absolute;right:10px;top:50%;transform:translateY(-50%);color:white;font-weight:bold;text-shadow:1px 1px 2px rgba(0,0,0,0.3);}
+    .progress-info{display:flex;justify-content:space-between;margin-bottom:10px;}
+    button{
+      padding:16px;border:none;border-radius:8px;
+      background:linear-gradient(to right,#25D366,#128C7E);
+      color:white;width:100%;font-size:1.1rem;cursor:pointer;margin:15px 0;
+      font-weight:bold;display:flex;align-items:center;justify-content:center;gap:10px;
+      transition:transform 0.3s,box-shadow 0.3s; position:relative;
+    }
+    button:hover{transform:translateY(-2px);box-shadow:0 6px 12px rgba(0,0,0,0.15);}
+    button:active{transform:translateY(0);}
+    button:disabled{background:#b0b0b0;cursor:not-allowed;}
+    .button-alert{
+      position:absolute;bottom:-35px;left:50%;transform:translateX(-50%);
+      background:#ffebee;color:#d32f2f;padding:6px 12px;border-radius:6px;
+      font-size:0.9rem;box-shadow:0 2px 6px rgba(0,0,0,0.2);white-space:nowrap;
+      animation:fadeIn 0.5s;
+    }
+    .hidden{display:none;}
+    .reward-section{text-align:center;padding:25px;background:linear-gradient(135deg,#e0f7fa 0%,#b2ebf2 100%);border-radius:10px;margin-top:25px;animation:fadeIn 1s;}
+    .reward-section h3{color:#00695c;margin-bottom:15px;font-size:1.8rem;}
+    .download-btn{background:linear-gradient(to right,#ff5722,#ff9800);font-size:1.2rem;padding:18px;}
+    .countdown{font-size:0.9rem;color:#666;text-align:center;margin-top:10px;font-weight:600;}
+    footer{text-align:center;padding:20px;color:#666;font-size:0.9rem;background:white;margin-top:auto;}
+    @keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+    @media(max-width:600px){.container{margin:20px;padding:20px;}h1{font-size:1.5rem;}.feature{flex:1 1 100%;}}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><i class="fas fa-book"></i></div>
+  <h1>Assamese ebook store</h1>
+  <p class="subtitle">SSC আৰু অসম চৰকাৰৰ নিযুক্তিমূলক পৰীক্ষাৰ বাবে</p>
+</header>
+
+<div class="container">
+  <div class="book-cover">
+    <img src="https://i.postimg.cc/nVks5sg2/20250907-120021.jpg">
+  </div>
+  
+  <div class="features">
+    <div class="feature"><i class="fas fa-globe-asia"></i><h3>অসমীয়া অনুবাদ</h3><p>সম্পূৰ্ণ অসমীয়া ভাষাত</p></div>
+    <div class="feature"><i class="fas fa-calculator"></i><h3>সম্পূৰ্ণ গনিত</h3><p>complete assamese explanation of all chapter + chapterwise MCQ with solution </p></div>
+    <div class="feature"><i class="fas fa-trophy"></i><h3>পৰীক্ষাৰ বাবে</h3><p>SSC, ADRE, Assam police, and all other goverment exam </p></div>
+  </div>
+
+  <div class="price">FREE ত লাভ কৰিবলৈ  ১১ জনলৈ share কৰক </div>
+
+  <div class="form-group">
+    <label for="userPhone">আপোনাৰ ম'বাইল নম্বৰ লিখক:</label>
+    <input type="tel" id="userPhone" placeholder="১০-অংকৰ ম'বাইল নম্বৰ" maxlength="10">
+  </div>
+
+  <div class="progress-info">
+    <span>কামৰ অগ্ৰগতি:</span>
+    <span id="progressPercent">0%</span>
+  </div>
+  <div class="progress-container">
+    <div class="progress-bar" id="progressBar"><div class="progress-text">0%</div></div>
+  </div>
+  <div class="countdown" id="countdown"></div>
+
+  <div style="position:relative;">
+    <button onclick="shareOnWhatsApp()" id="shareBtn" disabled>
+      <i class="fab fa-whatsapp"></i> WhatsApp-ত Share কৰক
+    </button>
+    <div id="buttonAlert" class="button-alert hidden">⚠️ অনুগ্ৰহ কৰি বেলেগ বেলেগ number ত share কৰক!</div>
+  </div>
+
+  <div id="rewardSection" class="hidden reward-section">
+    <h3><i class="fas fa-gift"></i> অভিনন্দন! Ebook Access Unlocked!</h3>
+    <p>আপুনি সফলভাবে কাম সম্পূৰ্ণ কৰিলে। এতিয়া ebook ডাউনলোড কৰিব পাৰে।</p>
+    <a href="https://drive.google.com/file/d/1hvG0aPMMIUUW-tKqfE3qInhN-BvFxYm7/view?usp=drivesdk" target="_blank">
+      <button class="download-btn"><i class="fas fa-download"></i> ডাউনলোড Free Ebook</button>
+    </a>
+  </div>
+</div>
+
+<footer>
+  <p>© 2023 Lucent GK Assamese. সকলো অধিকাৰ সংৰক্ষিত।</p>
+</footer>
+
+<script>
+  let shareClicks = 0;
+  const progressSteps = [35, 60, 98, 100];
+  const shareMsg = "📘 Get Lucent GK অসমীয়া অনুবাদ + সম্পূৰ্ণ গনিত FREE! Open this link: https://testbookassam.github.io/Free-Ebook-referral-/";
+  
+  const progressBar = document.getElementById("progressBar");
+  const progressPercent = document.getElementById("progressPercent");
+  const rewardSection = document.getElementById("rewardSection");
+  const phoneInput = document.getElementById("userPhone");
+  const shareBtn = document.getElementById("shareBtn");
+  const countdownEl = document.getElementById("countdown");
+  const buttonAlert = document.getElementById("buttonAlert");
+
+  // Enable button only if valid number
+  phoneInput.addEventListener("input", () => {
+    const phone = phoneInput.value.trim();
+    shareBtn.disabled = !/^[0-9]{10}$/.test(phone);
+  });
+
+  function sendDataToSheet(phone) {
+    fetch("https://script.google.com/macros/s/AKfycbyvzlaq-XDQJSRWD6Vok63NH0oCnHXywSYLn6PpAZZRNGp4uosts2k8CUBJMmdkzdKWBg/exec", {
+      method: "POST",
+      body: JSON.stringify({ phone }),
+      headers: {
+        "Content-Type": "application/json"
+      }
+    })
+    .then(r => r.json())
+    .then(data => {
+      // Success: You can show a message or console.log(data)
+    })
+    .catch(e => {
+      // Error handling
+      console.error("Sheet error:", e);
+    });
+  }
+
+  function shareOnWhatsApp() {
+    const phone = phoneInput.value.trim();
+    if (!/^[0-9]{10}$/.test(phone)) {
+      alert("⚠️ অনুগ্ৰহ কৰি বৈধ ১০-অংকৰ ম'বাইল নম্বৰ লিখক।");
+      return;
+    }
+    sendDataToSheet(phone);
+
+    // WhatsApp redirect
+    const whatsappUrl = `https://wa.me/?text=${encodeURIComponent(shareMsg)}`;
+    window.open(whatsappUrl, "_blank");
+
+    // Disable button during countdown
+    shareBtn.disabled = true;
+    let countdown = 3;
+    countdownEl.textContent = `Task will be added in ${countdown} seconds...`;
+
+    const countdownInterval = setInterval(() => {
+      countdown--;
+      if (countdown > 0) {
+        countdownEl.textContent = `Task will be added in ${countdown} seconds...`;
+      } else {
+        clearInterval(countdownInterval);
+        countdownEl.textContent = "";
+        updateProgress();
+        shareBtn.disabled = !/^[0-9]{10}$/.test(phoneInput.value.trim());
+      }
+    }, 1000);
+  }
+
+  function updateProgress() {
+    if (shareClicks >= progressSteps.length) return;
+
+    shareClicks++;
+    const percent = progressSteps[shareClicks - 1];
+    progressBar.style.width = percent + "%";
+    progressBar.querySelector('.progress-text').textContent = percent + "%";
+    progressPercent.textContent = percent + "%";
+
+    // Show inline alert after 3rd click
+    if (shareClicks === 3) {
+      buttonAlert.classList.remove("hidden");
+      setTimeout(() => {
+        buttonAlert.classList.add("hidden");
+      }, 30000);
+    }
+
+    // Unlock reward after 4th click
+    if (shareClicks === 4) {
+      rewardSection.classList.remove("hidden");
+    }
+  }
+</script>
+
+</body>
+</html>
